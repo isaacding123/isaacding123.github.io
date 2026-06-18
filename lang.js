@@ -24,7 +24,6 @@ window.lang = {
         "text17": "Telephone: ",
         "text18": "Favourite food: ",
     },
-    
     "zh-cn": {
         "title0": "起始页",
         "title1": "项目",
