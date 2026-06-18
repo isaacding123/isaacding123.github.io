@@ -14,7 +14,6 @@ select {
     font-family: Menlo, Monaco, "Courier New", monospace;
     border-width: 1px;
     border-radius: 3px;
-    z-index: 15;
 }
 select.light {
     background-color: #fafafa;
@@ -54,10 +53,10 @@ input {
     border-radius: 3px;
 }
 .input0 {
-    width: 70px;
+    width: 60px;
 }
 .input1 {
-    width: 120px;
+    width: 110px;
 }
 .input2 {
     width: 180px;

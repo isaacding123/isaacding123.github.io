@@ -32,7 +32,8 @@ function upd_lang() {
         data = i.getAttribute("text")
         i.textContent = texts[lang][data]
     })
-    document.title = texts[lang]["title0"]
+    title = document.querySelector("title").getAttribute("title")
+    document.title = texts[lang][title]
     tmp.set("lang", lang)
     tmp = window.location.pathname + "?" + tmp.toString()
     window.history.replaceState({}, "", tmp)
