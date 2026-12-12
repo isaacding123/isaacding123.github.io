@@ -46,6 +46,13 @@ a.dark {
     background-color: #202020;
     color: #fafafa;
 }
+a.nowrap {
+    white-space: nowrap;
+}
+a.link {
+    color: #0070d0;
+    cursor: pointer;
+}
 
 input {
     font-family: Menlo, Monaco, "Courier New", monospace;
@@ -105,4 +112,9 @@ button.dark {
     background-color: #202020;
     border-color: #fafafa;
     color: #fafafa;
+}
+
+div.row {
+    display: flex;
+    gap: 5px;
 }

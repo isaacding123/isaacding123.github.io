@@ -4,6 +4,7 @@ window.lang = {
         "tit-project":   "Project",
         "tit-ca":        "Class album",
         "tit-blog":      "Blogs",
+        "tit-link":      "Links",
         "txt-empty":     "Nothing here!",
         "txt-project":   "Other project",
         "txt-ca":        "Class album",
@@ -24,13 +25,16 @@ window.lang = {
         "txt-female":    "Female",
         "txt-tel":       "Telephone: ",
         "txt-WebMC":     "WebMC",
-        "txt-link":      "Links"
+        "txt-link":      "Links",
+        "txt-OJMS":      "OJ Maintainer Simulator",
+        "txt-click":     "Click here to jump"
     },
     "zh-cn": {
         "tit-homepage":  "起始页",
         "tit-project":   "项目",
         "tit-ca":        "同学录",
         "tit-blog":      "博客",
+        "tit-link":      "站外链接",
         "txt-empty":     "这里什么也木有!",
         "txt-project":   "其他项目",
         "txt-ca":        "同学录",
@@ -51,6 +55,8 @@ window.lang = {
         "txt-submit":    "提交",
         "txt-blog":      "博客",
         "txt-WebMC":     "WebMC",
-        "txt-link":      "站外链接"
+        "txt-link":      "站外链接",
+        "txt-OJMS":      "OJ 运维模拟器",
+        "txt-click":     "点击跳转"
     }
 }
