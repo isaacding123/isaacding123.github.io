@@ -32,7 +32,7 @@ window.lang = {
         "txt-clickd":    "Click here to download",
         "txt-wm_sum":    "A offline, web-based Minecraft, based on Eaglercraft(MCJS)",
         "txt-wm_tip1":   "Direct play is not supported currently, because the WASM assets file needs to be downloaded.",
-        "txt-wm_tip2":   "The resource file are quite large and updated usually, so it need to be downloaded from the MCJS server. See",
+        "txt-wm_tip2":   "The resource file are quite large and updated usually, so it need to be downloaded from the MCJS server. See ",
         "txt-wm_mcjs":   "MCJS Official website",
         "txt-wm_ld":     "Luancher download (Download direct from this website)",
         "txt-wm_8.8d1":  "1.8.8 Assets File (MCJS Mirror 1)",
@@ -47,8 +47,8 @@ window.lang = {
         "txt-wm_20.6d2": "1.20.6 Assets File (MCJS Mirror 2)",
         "txt-wm_21.11d1":"1.21.11 Assets File (MCJS Mirror 1)",
         "txt-wm_21.11d2":"1.21.11 Assets File (MCJS Mirror 2)",
-        "txt-wm_d1":     "普通下载",
-        "txt-wm_d2":     "备用下载"
+        "txt-wm_d1":     "Normal download links",
+        "txt-wm_d2":     "Backup download links"
     },
     "zh-cn": {
         "tit-homepage":  "起始页",
@@ -98,7 +98,7 @@ window.lang = {
         "txt-wm_20.6d2": "1.20.6资源文件下载(MCJS镜像2)",
         "txt-wm_21.11d1":"1.21.11资源文件下载(MCJS镜像1)",
         "txt-wm_21.11d2":"1.21.11资源文件下载(MCJS镜像2)",
-        "txt-wm_d1":     "普通下载",
-        "txt-wm_d2":     "备用下载"
+        "txt-wm_d1":     "普通下载链接",
+        "txt-wm_d2":     "备用下载链接"
     }
 }
