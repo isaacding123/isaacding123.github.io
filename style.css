@@ -1,5 +1,6 @@
 body {
     font-family: Menlo, Monaco, "Courier New", monospace;
+    font-size: 17px;
 }
 body.light {
     background-color: #fafafa;
@@ -52,6 +53,16 @@ a.nowrap {
 a.link {
     color: #0070d0;
     cursor: pointer;
+}
+a.tip {
+    color: #707070;
+    font-size: 14px;
+    margin-left: 10px;
+}
+a.tip-link {
+    color: #507590;
+    cursor: pointer;
+    font-size: 14px;
 }
 
 input {
@@ -117,4 +128,5 @@ button.dark {
 div.row {
     display: flex;
     gap: 5px;
+    margin-left: 0px;
 }
