@@ -37,18 +37,9 @@ function upd_lang() {
     tmp.set("lang", lang)
     tmp = window.location.pathname + "?" + tmp.toString()
     window.history.replaceState({}, "", tmp)
-    elem = document.getElementById("project")
-    if (elem != null) {
-        elem.href = './projects/?lang=' + lang;
-    }
-    elem = document.getElementById("blogs")
-    if (elem != null) {
-        elem.href = './blogs/?lang=' + lang;
-    }
-    elem = document.getElementById("class-album")
-    if (elem != null) {
-        elem.href = './class-album/?lang=' + lang;
-    }
+    document.querySelectorAll("[href]").forEach(i => {
+        i.href = i.href + '?lang=' + lang;
+    })
 }
 
 function event_lis() {
