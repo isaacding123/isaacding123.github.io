@@ -37,8 +37,10 @@ function upd_lang() {
     tmp.set("lang", lang)
     tmp = window.location.pathname + "?" + tmp.toString()
     window.history.replaceState({}, "", tmp)
-    document.querySelectorAll("[link]").forEach(i => {
-        i.href = i.link + '?lang=' + lang;
+    document.querySelectorAll("[href]").forEach(i => {
+        url = new URL(i.href, location.href)
+        url.searchParams.set("lang", lang)
+        i.href = url.href
     })
 }
 
