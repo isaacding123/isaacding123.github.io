@@ -24,10 +24,8 @@ function upd_theme() {
 
 function upd_lang() {
     tmp = new URLSearchParams(window.location.search)
-    if (lang == "") {
-        if (tmp.has("lang")) lang = tmp.get("lang")
-        else lang = "zh-cn"
-    }
+    if (tmp.has("lang")) lang = tmp.get("lang")
+    else lang = "zh-cn"
     document.querySelectorAll("[text]").forEach(i => {
         data = i.getAttribute("text")
         i.textContent = texts[lang][data]
