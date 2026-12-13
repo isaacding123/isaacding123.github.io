@@ -1,5 +1,5 @@
 let texts = window.lang
-let lang = "zh-cn"
+let lang = ""
 
 function upd_theme() {
     hour = new Date().getHours()
@@ -24,8 +24,10 @@ function upd_theme() {
 
 function upd_lang() {
     tmp = new URLSearchParams(window.location.search)
-    if (tmp.has("lang")) lang = tmp.get("lang")
-    else lang = "zh-cn"
+    if (lang == "") {
+        if (tmp.has("lang")) lang = tmp.get("lang")
+        else lang = "zh-cn"
+    }
     document.querySelectorAll("[text]").forEach(i => {
         data = i.getAttribute("text")
         i.textContent = texts[lang][data]
