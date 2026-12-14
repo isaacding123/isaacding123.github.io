@@ -48,7 +48,8 @@ window.lang = {
         "txt-wm_21.11d1":"1.21.11 Assets File (MCJS Mirror 1)",
         "txt-wm_21.11d2":"1.21.11 Assets File (MCJS Mirror 2)",
         "txt-wm_d1":     "Normal download links",
-        "txt-wm_d2":     "Backup download links"
+        "txt-wm_d2":     "Backup download links",
+        "txt-download":  "Download"
     },
     "zh-cn": {
         "tit-homepage":  "起始页",
@@ -99,6 +100,7 @@ window.lang = {
         "txt-wm_21.11d1":"1.21.11资源文件下载(MCJS镜像1)",
         "txt-wm_21.11d2":"1.21.11资源文件下载(MCJS镜像2)",
         "txt-wm_d1":     "普通下载链接",
-        "txt-wm_d2":     "备用下载链接"
+        "txt-wm_d2":     "备用下载链接",
+        "txt-download":  "下载"
     }
 }
