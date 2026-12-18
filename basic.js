@@ -39,6 +39,8 @@ function upd_lang() {
     window.history.replaceState({}, "", tmp)
     document.querySelectorAll("[href]").forEach(i => {
         url = new URL(i.href, location.href)
+        if (url.origin != location.origin) 
+            return
         url.searchParams.set("lang", lang)
         i.href = url.href
     })
